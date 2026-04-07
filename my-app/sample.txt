@@ -1,0 +1,1 @@
+this is a demo file for zlib  compression and decompression in Nodejs. we are learning how to use it 
